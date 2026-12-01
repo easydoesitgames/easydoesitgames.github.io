@@ -1,3 +1,1 @@
-# app-ads.txt for Easy Does It
-# AdMob: replace this file with the line from AdMob (Apps > View all apps > app-ads.txt).
-# It looks like: google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-1409178393862980, DIRECT, f08c47fec0942fa0
